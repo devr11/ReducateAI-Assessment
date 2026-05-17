@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Sora:wght@100..800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 116px;
+}
+
+body {
+  margin: 0;
+  background: #f7f3ea;
+  color: #123222;
+  font-family: Inter, Arial, sans-serif;
+}
+
+::selection {
+  background: #0b6b43;
+  color: #ffffff;
+}
+
+.font-display {
+  font-family: Sora, Inter, Arial, sans-serif;
+}
+
+.mesh-dark {
+  background:
+    radial-gradient(circle at 18% 22%, rgba(35, 169, 111, 0.34), transparent 30%),
+    radial-gradient(circle at 82% 12%, rgba(242, 183, 5, 0.2), transparent 28%),
+    radial-gradient(circle at 70% 82%, rgba(7, 56, 32, 0.84), transparent 38%),
+    linear-gradient(135deg, #073820 0%, #0b4b2c 100%);
+}
+
+.mesh-blue {
+  background:
+    radial-gradient(circle at 10% 20%, rgba(35, 169, 111, 0.32), transparent 26%),
+    radial-gradient(circle at 90% 75%, rgba(242, 183, 5, 0.2), transparent 30%),
+    #073820;
+}
+
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.18;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 260 260' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.38'/%3E%3C/svg%3E");
+}
+
+.glass-card {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+}
+
+.section-pad {
+  padding: 96px 20px;
+}
+
+@media (min-width: 1024px) {
+  .section-pad {
+    padding: 128px 32px;
+  }
+}
+
+.pause-marquee:hover > * {
+  animation-play-state: paused;
+}
+
+.stripe-bg {
+  background-image: linear-gradient(135deg, rgba(26, 26, 46, 0.04) 25%, transparent 25%, transparent 50%, rgba(26, 26, 46, 0.04) 50%, rgba(26, 26, 46, 0.04) 75%, transparent 75%, transparent);
+  background-size: 28px 28px;
+}
+
+.interactive {
+  cursor: pointer;
+}
+
+.video-cover-frame {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  height: 56.25vw;
+  min-height: 100%;
+  min-width: 100%;
+  width: 177.77777778vh;
+  transform: translate(-50%, -50%);
+}
+
+.hero-crest {
+  filter: drop-shadow(0 30px 70px rgba(0, 0, 0, 0.38));
+}
+
+.hero-news-card {
+  transform: translateX(-50%);
+}
+
+.liquid-wave {
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 210px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.liquid-wave svg {
+  position: absolute;
+  inset: auto 0 0 0;
+  width: 200%;
+  height: 100%;
+  animation: waveSlide 12s ease-in-out infinite alternate;
+}
+
+.liquid-wave svg:nth-child(2) {
+  opacity: 0.48;
+  animation-duration: 16s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes waveSlide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-25%);
+  }
+}
+
+@media (max-width: 767px) {
+  .video-cover-frame {
+    height: 100%;
+    width: 220vh;
+  }
+}

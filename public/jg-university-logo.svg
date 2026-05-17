@@ -1,0 +1,35 @@
+<svg width="307" height="198" viewBox="0 0 307 198" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="307" height="198" fill="white"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88 29v113c0 23-34 23-34 0" stroke="#d8ae2e" stroke-width="3"/>
+    <path d="M92 29v113c0 23-34 23-34 0" stroke="#b11209" stroke-width="3"/>
+    <path d="M78 48c-21-7-35 4-35 20 0 9 6 16 15 18-13 4-19 13-19 24 0 16 14 27 34 21" stroke="#d8ae2e" stroke-width="3"/>
+    <path d="M100 48c21-7 35 4 35 20 0 9-6 16-15 18 13 4 19 13 19 24 0 16-14 27-34 21" stroke="#d8ae2e" stroke-width="3"/>
+    <path d="M61 67h22M52 91h31M55 116h28M105 67h22M105 91h31M105 116h28" stroke="#d8ae2e" stroke-width="3"/>
+    <path d="M88 133c8-12 19-13 26 0" stroke="#b11209" stroke-width="4"/>
+  </g>
+  <circle cx="88" cy="29" r="4" fill="#b11209"/>
+  <circle cx="54" cy="142" r="4" fill="#b11209"/>
+  <circle cx="115" cy="133" r="4" fill="#b11209"/>
+  <circle cx="43" cy="67" r="4" fill="#d8ae2e"/>
+  <circle cx="136" cy="91" r="4" fill="#d8ae2e"/>
+  <circle cx="74" cy="116" r="4" fill="#d8ae2e"/>
+  <circle cx="104" cy="133" r="4" fill="#d8ae2e"/>
+  <path d="M195 16h20v111c0 30-20 48-51 48-24 0-43-12-51-34l18-9c6 15 17 24 33 24 20 0 31-11 31-32V16Z" fill="url(#paint0_linear)"/>
+  <path d="M262 15c27 0 44 17 44 47v7h-20v-7c0-18-9-29-24-29s-24 11-24 29v67c0 18 9 29 24 29s24-11 24-29v-22h-25V88h45v41c0 30-17 48-44 48s-44-18-44-48V63c0-30 17-48 44-48Z" fill="url(#paint1_linear)"/>
+  <path d="M178 150h10v28c0 6-3 10-10 10s-10-4-10-10v-28h10v28c0 2 1 3 2 3s2-1 2-3v-28h-4Z" fill="#d8ae2e"/>
+  <text x="191" y="175" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="800" fill="#d8ae2e">UNIVERSITY</text>
+  <text x="180" y="192" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#333333">EXCELLENCE BY CHOICE</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="209" y1="16" x2="161" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#991006"/>
+      <stop offset="0.55" stop-color="#e22416"/>
+      <stop offset="1" stop-color="#981006"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="262" y1="15" x2="262" y2="177" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#991006"/>
+      <stop offset="0.5" stop-color="#e22416"/>
+      <stop offset="1" stop-color="#981006"/>
+    </linearGradient>
+  </defs>
+</svg>
